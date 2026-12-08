@@ -19,3 +19,4 @@ router.patch('/:id/cancel', authorize('patient'), cancelAppointment);
 router.patch('/:id/status', authorize('doctor'), updateAppointmentStatus);
 
 module.exports = router;
+

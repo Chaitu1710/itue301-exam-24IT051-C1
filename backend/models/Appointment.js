@@ -65,3 +65,4 @@ appointmentSchema.index({ patientId: 1, date: -1 });
 
 module.exports = mongoose.model('Appointment', appointmentSchema);
 module.exports.ALLOWED_TIME_SLOTS = ALLOWED_TIME_SLOTS;
+

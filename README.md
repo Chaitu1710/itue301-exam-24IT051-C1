@@ -180,3 +180,4 @@ The HTTP `201` response completed in `10ms`, while the 2-second simulated SMS re
 2. **In-Process EventEmitter:** `EventEmitter` only notifies listeners within the same Node.js process, so events emitted on one instance cannot be consumed by workers on other instances.
 3. **Booking Race Condition:** Two simultaneous requests for the same `(doctorId, date, timeSlot)` routed to different instances can both pass the `findOne` check before either writes to MongoDB.
 4. **Production Architecture:** Replace `node-cache` with a shared **Redis** cluster, replace `EventEmitter` with a distributed message broker (**RabbitMQ** or **Kafka**), enforce slot uniqueness atomically in MongoDB (e.g., partial unique index on `{ doctorId, date, timeSlot }` where `status != 'cancelled'`), and keep all backend instances **stateless** using JWTs.
+

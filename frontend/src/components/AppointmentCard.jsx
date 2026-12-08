@@ -67,3 +67,4 @@ const AppointmentCard = ({
 };
 
 export default AppointmentCard;
+

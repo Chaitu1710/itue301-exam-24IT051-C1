@@ -150,3 +150,4 @@ const MyAppointmentsPage = () => {
 };
 
 export default MyAppointmentsPage;
+

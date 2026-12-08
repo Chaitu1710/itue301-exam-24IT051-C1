@@ -9,3 +9,4 @@ router.get('/', getDoctors);
 router.patch('/:id', authGuard, authorize('doctor', 'admin'), updateDoctor);
 
 module.exports = router;
+

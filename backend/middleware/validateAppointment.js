@@ -62,3 +62,4 @@ const validateAppointment = (req, res, next) => {
 };
 
 module.exports = validateAppointment;
+

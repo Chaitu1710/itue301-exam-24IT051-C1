@@ -26,3 +26,4 @@ const registerReminderListener = () => {
 };
 
 module.exports = registerReminderListener;
+
