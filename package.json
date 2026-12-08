@@ -1,0 +1,15 @@
+{
+  "name": "medislot-clinic-appointment-booking",
+  "version": "1.0.0",
+  "description": "ITUE301 Set B - MediSlot Clinic Appointment Booking System (24IT051 - Batch C1)",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n BACKEND,FRONTEND -c blue,teal \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "npm --prefix backend start",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
