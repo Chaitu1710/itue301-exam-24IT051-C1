@@ -1,0 +1,76 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2388 >>
+stream
+BT
+/F1 11 Tf
+50 760 Td
+16 TL
+(MEDISLOT - CLINIC APPOINTMENT BOOKING SYSTEM) Tj
+T* (ITUE301 - Open-Book Practical Examination \(Set B\)) Tj
+T* (CHARUSAT University | CSPIT | Roll No: 24IT051 | Batch: C1) Tj
+T* (Repository: https://github.com/Chaitu1710/itue301-exam-24IT051-C1) Tj
+T* (------------------------------------------------------------------------) Tj
+T* (1. INTRODUCTION & OBJECTIVES) Tj
+T* (MediSlot is a full-stack MERN clinic appointment booking platform.) Tj
+T* (Objectives: Role-based JWT auth, React lazy loading, REST API with) Tj
+T* (validation, Mongoose schemas/indexes, node-cache, and EventEmitter.) Tj
+T* () Tj
+T* (2. TECHNOLOGY STACK) Tj
+T* (Frontend: React 18, Vite 6, React Router DOM 7, Context API, Axios, CSS) Tj
+T* (Backend : Node.js, Express.js, Mongoose, bcryptjs, jsonwebtoken, node-cache) Tj
+T* (Database: MongoDB \(127.0.0.1:27017/medislot\)) Tj
+T* () Tj
+T* (3. IMPLEMENTED TASKS SUMMARY) Tj
+T* (- Task 1: LoginPage, BookAppointmentPage, MyAppointmentsPage, DoctorPanel,) Tj
+T* (  AppointmentCard, NavBar, ProtectedRoute, AuthContext.) Tj
+T* (- Task 2: Axios integration via VITE_API_URL, client-side filtering,) Tj
+T* (  optimistic/local cancel update, React.lazy + Suspense for DoctorPanel.) Tj
+T* (- Task 3: 8 REST endpoints, requestLogger, authGuard, authorize, 404 &) Tj
+T* (  global errorHandler. Richardson Maturity Model: Level 2.) Tj
+T* (- Task 4: User, Doctor, Appointment schemas with timestamps & indexes,) Tj
+T* (  seedDoctors.js \(4 doctors, 1 unavailable\), server-side fee calculation.) Tj
+T* (- Task 5: node-cache \(60s TTL, X-Cache HIT/MISS\), EventEmitter async) Tj
+T* (  2s SMS reminder listener, and multi-instance scaling analysis.) Tj
+T* () Tj
+T* (4. MEASURED BUILD & CACHE RESULTS) Tj
+T* (Frontend Build: index-CQNCFe13.js = 258.20 kB \(gzip 86.84 kB\)) Tj
+T* (                DoctorPanel-B7bnFCSn.js = 2.00 kB \(gzip 0.85 kB\)) Tj
+T* (Cache MISS \(3 trials\): 16.25 ms, 3.32 ms, 2.92 ms \(Avg: 7.50 ms\)) Tj
+T* (Cache HIT  \(3 trials\):  1.19 ms, 0.67 ms, 0.74 ms \(Avg: 0.87 ms\)) Tj
+T* () Tj
+T* (5. EVENT-DRIVEN CONSOLE EVIDENCE) Tj
+T* ([REMINDER] start 2026-12-08T08:41:34.078Z | MS-20261208-523FAF) Tj
+T* (POST /api/v1/appointments 201 10ms) Tj
+T* ([REMINDER] done 2026-12-08T08:41:36.081Z | MS-20261208-523FAF) Tj
+T* () Tj
+T* (6. CONCLUSION) Tj
+T* (All 5 examination tasks were implemented, integrated, and verified.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002680 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2748
+%%EOF
